@@ -1,0 +1,136 @@
+/* Base Styles */
+.app {
+  font-family: 'Arial', sans-serif;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  color: #333;
+}
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tagline {
+  color: #666;
+  font-style: italic;
+  margin-top: -15px;
+}
+
+/* Light Controls */
+.light-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.torch-button {
+  padding: 15px 30px;
+  font-size: 18px;
+  background: #ff4444;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.torch-button.active {
+  background: #44ff44;
+  box-shadow: 0 0 20px #44ff44;
+}
+
+/* Prank List */
+.prank-list {
+  margin-top: 20px;
+}
+
+.category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.category-filter button {
+  padding: 8px 15px;
+  background: #eee;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.category-filter button.active {
+  background: #444;
+  color: white;
+}
+
+.effects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.effect-card {
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.effect-card:hover {
+  transform: translateY(-5px);
+}
+
+.effect-card.selected {
+  border: 2px solid #44ff44;
+}
+
+/* Sensor Controls */
+.sensor-controls {
+  padding: 20px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.sensor-toggle {
+  margin: 10px 0;
+}
+
+.sensor-toggle label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .effects-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+  
+  .torch-button {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 10px;
+  }
+  
+  .effects-grid {
+    grid-template-columns: 1fr;
+  }
+}
